@@ -1,0 +1,492 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+body{
+   
+    background-size: cover;
+    height: 140vh;
+    width: 100%;
+    height: 100%;
+}
+.navBar{
+    width: 100%;
+    height: 8vh;
+    background-color: black;
+    color: white;
+    position: fixed;
+    z-index: 1;
+    padding-top: 10px;
+}
+.navBar .logo1{
+    height: 50px;
+    width: 50px;
+    position: fixed;
+    right: 10px;
+    top: 5px;
+    border-radius: 50px;
+}
+.navBar .logo2{
+    height: 50px;
+    width: 50px;
+    position: fixed;
+    left: 10px;
+    top: 5px;
+    border-radius: 50px;
+}
+.navBar h1{
+    text-align: center;
+}
+nav{
+    position: absolute;
+    right: 50px;
+    bottom: 10px;
+}
+nav a{
+    text-decoration: none;
+    color: white;
+    font-size: 20px;
+    margin-right: 15px;
+    text-align: center;
+    transition: all ease-in-out 0.3s;
+    padding-top: 3px;
+    padding-bottom: 3px;
+    padding-left: 5px;
+    padding-right: 5px;
+}
+nav a:hover{
+    background-color: brown;
+}
+.banner{
+    background-color: rgba(0, 0, 0, 0.4);
+    height: 30vh;
+    width: 50%;
+    position: relative;
+    left: 22%;
+    top: 22vh;
+    border: 2px solid white;
+    padding: 25px;
+    z-index: 0;
+}
+.banner h2{
+    text-align: center; 
+    color: white;
+    margin-bottom: 20px;
+    margin-top: 10px;
+}
+.banner p{
+    color: white;
+    font-size: 20px;
+    text-align: justify;
+}
+.footer{
+    background-color: black;
+    height: 30vh;
+    width: 100%;
+    position: fixed;
+    bottom: 0;
+    z-index: 1;
+}
+
+button {
+    background-color: #ffffff;
+    color: rgb(17, 17, 17);
+    padding-top: 1vh;
+    padding-bottom: 1vh;
+    text-align: center;
+    cursor: pointer;
+    border-color: red;
+    width: 25%;
+    margin-left: 38%;
+    margin-top: 10vh;
+}
+.button a{ 
+    text-decoration: none;
+}
+button a{
+    text-decoration: none;
+}
+.footer .logo3{
+    height: 100px;
+    width: 100px;
+    bottom: 15%;
+    position: fixed;
+    left: 7%;
+    border: 2px solid rgb(238, 8, 8);
+    border-radius: 80px;
+}
+
+.row{
+    width: 100%;
+    margin: auto;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    
+}
+
+.row h3 {
+    color: #ffffff;
+    position: fixed;
+    left: 2%;
+    bottom: 4vh;
+    text-align: center;
+    font-style: italic;
+}
+.col{
+    flex-basis: 30%;
+}
+
+.col h3{
+    color: #ffffff;
+    width: fit-content;
+    margin-bottom: 40px;
+    position: relative;
+    left: 75%;
+    bottom: -3vh;
+    font-style: normal;
+}
+
+.col p{
+    color: white;
+    margin-left: 60%; 
+    position: relative;
+    font-size: large;
+    left: 20%;
+    bottom: -2vh;
+    text-decoration: none;
+    margin-top: 10px;  
+}
+.col a{
+    color: white;
+    margin-left: 60%; 
+    position: relative;
+    font-size: large;
+    left: 20%;
+    bottom: -1vh;
+    text-decoration: none;
+}
+
+.col iframe{
+   margin-left: 380px;
+   margin-top: -10px;
+   width: 180px;
+   height: 150px;
+}
+
+.address{
+    background: url(Images/info.png)-50px 0px;
+    height: 50px;
+    width: 50px;
+    position: fixed;
+    right: 48%;
+    margin-top: 8px;
+    zoom: 90%;
+    bottom: 19vh;
+}
+.phone{
+    background: url(Images/info.png)-50px -50px;
+    height: 50px;
+    width: 50px;
+    position: fixed;
+    right: 48%;
+    margin-top: 8px;
+    zoom: 90%;
+    bottom: 10vh;
+}
+.email{
+    background: url(Images/info.png)0px -100px;
+    height: 100px;
+    width: 100px;
+    zoom: 60%;
+    position: fixed;
+    right: 47%;
+    margin-top: 5px;
+    bottom: 2vh;
+}
+.grayBar{
+    width: 100%;
+    height: 2vh;
+    background-color: gray;
+    padding-top: 1px;
+    position: fixed;
+    bottom: 0px;
+}
+.grayBar p{
+    color: white;
+    text-align: center;
+}
+.container{
+    padding-top: 10vh;
+}
+.container table{
+    margin: auto;
+    padding: 15px;
+    padding-top: 9vh;
+}
+.container table td{
+    padding-right: 15px;
+}
+.container table td img{
+    border: 5px solid yellow;
+    height: 100px;
+    width: 100px;
+    padding: 5px;
+}
+.container table td button{
+    background-color: yellow;
+    border-radius: 25px;
+    margin-left: 75%;
+    border: 0px;
+    text-decoration: none;
+    font-size: large;
+}
+.section button{
+    color: #000000;
+    background-color: rgb(255, 153, 0);
+    border-radius: 50px;
+    border: none;
+    margin-left: 500px;
+    
+}
+
+.banner1{
+    background-color: rgba(0, 0, 0, 0.4);
+    height: 50vh;
+    width: 50%;
+    position: fixed;
+    left: 25%;
+    top: 11vh;
+    border: 2px solid rgb(10, 107, 6);
+    border-radius: 50px;
+    padding: 25px;
+    z-index: 0;
+}
+
+.banner1 h3{
+    color: greenyellow;
+    font-size: 27px;
+}
+
+.form-content {
+    padding: 10px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    margin-bottom:5px;
+}
+
+input {
+    width: 100%;
+    height: 3vh;
+    padding: 2px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.button1{
+    position: fixed;
+    width: 25%;
+    height: 25px;
+    right: 38%;
+    bottom: 46vh;   
+}
+
+
+.img1{
+    width: 70%;
+    height: 100vh;
+    margin-left: 150px;
+    position: relative;
+}
+.table1{
+    padding-top: 20px;
+}
+.table1 h2{
+    font-size: 40px;
+    margin-left: 100px;
+    margin-bottom: 25px;
+    color: rgb(2, 2, 2);
+    margin-top: 50px;
+    text-decoration: underline 5px ;
+    position: relative;
+}
+.table1 p{
+    text-align: center;
+    margin-left: 10px;
+    margin-bottom: 850px;
+    color: rgb(2, 2, 2);
+    position: relative;
+}
+.vertLine{
+    height: 25%;
+    width: 2px;
+    background-color: black;
+    position: absolute;
+    top: 500px;
+    left: 1120px;
+
+}
+.button2 {
+    margin-top: -900px;
+    position: relative;
+    margin-left: 0px;
+   border: #000000;
+}
+
+.b1{
+    border: solid #000000 3px;
+    border-radius: 10px;
+    width: 100px;
+    text-decoration: none;
+}
+
+.sprite {
+    background-image: url(Images/icons.png);
+    background-repeat: no-repeat;
+    display: inline-block;
+    margin-left: 20px;
+    
+}
+
+.sprite:hover {
+    filter:  saturate(0%);
+}
+
+.sprite-1 {
+    width: 70px;
+    height: 70px;
+    background-position: -5px -5px;
+   
+}
+
+.sprite-2 {
+    width: 70px;
+    height: 70px;
+    background-position: -85px -5px;
+}
+
+.sprite-3 {
+    width: 70px;
+    height: 70px;
+    background-position: -165px -5px;
+}
+
+.sprite-4 {
+    width: 70px;
+    height: 70px;
+    background-position: -245px -5px;
+}
+
+.b1:hover{
+    border:  2px solid greenyellow;
+    cursor: help;
+}
+.b1 a{
+    color: black;
+    cursor: help;
+}
+.topic{
+    font-size: 20px;
+   padding-top: 120px;
+   padding-left: 100px;
+   color: yellowgreen;
+}
+
+.flex-container{
+    display: flex;
+    justify-content: space-around;
+    height: 110vh;
+}
+
+.card {
+    width: 200px;
+    height: 340px;
+    border: 1px solid #020202;
+    background-color: #ffffff;
+    padding: 70px;
+    text-align: center;
+    margin-top: 20px;
+    
+}
+
+.card p{
+    font-style: italic;
+    font-size: 17px;
+}
+
+.contact-background{
+    filter: blur(4px);
+}
+    
+.banner2{
+    background-color: rgba(39, 148, 211, 0.7);
+    height: 50vh;
+    width: 50%;
+    position: fixed;
+    left: 25%;
+    top: 11vh;
+    border: 2px solid rgb(10, 107, 6);
+    border-radius: 5px;
+    padding: 25px;
+    z-index: 0;
+}
+
+.banner2 h2{
+    color: rgb(0, 0, 0);
+    font-size: 37px;
+}
+
+.form-content2 {
+    padding: 10px;
+    border-radius: 5px;
+}
+
+label {
+    display: block;
+    margin-bottom:5px;
+    height: 20px;
+}
+
+input {
+    width: 100%;
+    height: 3vh;
+    padding: 2px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.button3 {
+    position:fixed;
+    width: 900px;
+    height: 25px;
+    bottom: 45vh;
+    right: 62%;
+    border-radius: 25px;
+}
+.message{
+    width: 100%;
+    height: 10vh;
+    padding: 2px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    resize: none;
+}
+
+.message:hover{
+ background-color: yellow;
+}
+.button3 button{
+    background-color: yellow;
+    border-radius: 25px;
+    border: none;
+    width: 90vh;
+    position: fixed;
+}
+
+.form-content2 input:hover{
+    background-color: yellow;
+}
